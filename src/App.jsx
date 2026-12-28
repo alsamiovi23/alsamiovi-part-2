@@ -139,7 +139,7 @@ export default function App() {
       </AnimatePresence>
 
       <footer>
-        <span>&lt;/&gt; Built with React + Vite</span>
+        <span>&lt;/&gt; Built with React + Vite · <a href="https://alsamiovi.me/">Al-Sami Ovi’s current portfolio</a></span>
         <span className="sig">Same guy, new ideas.</span>
       </footer>
     </>
